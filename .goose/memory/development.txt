@@ -1,0 +1,3 @@
+# ['linkedin', 'script', 'python']
+LinkedIn Post Creator script location: /Users/landry/Dev-Projects/linkedin_post_creator.py
+
