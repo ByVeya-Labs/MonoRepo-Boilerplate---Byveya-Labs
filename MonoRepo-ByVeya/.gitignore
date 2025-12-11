@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+dist/
+build/
+.turbo/
+.env*
+apps/web/.next/
+apps/mobile/.expo/
+apps/mobile/.eas/
+

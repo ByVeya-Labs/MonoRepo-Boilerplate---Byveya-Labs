@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "strict": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@repo/ui": ["../ui/src"],
+      "@repo/hooks": ["../hooks/src"],
+      "@repo/utils": ["../utils/src"],
+      "@repo/types": ["../types/src"],
+      "@repo/types/*": ["../types/src/*"],
+      "@repo/supabase": ["../supabase/src"],
+      "@repo/ai": ["../ai/src"],
+      "@repo/desk": ["../desk/src"]
+    },
+    "skipLibCheck": true
+  }
+}
